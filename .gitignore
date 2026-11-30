@@ -49,3 +49,7 @@ app.*.map.json
 
 # Local Project Documentation (Kept locally only, excluded from git)
 /docs/
+
+# Compiled Android APKs
+*.apk
+
